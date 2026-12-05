@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rush Animation | Professional Animation Studio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}html{scroll-behavior:smooth}body{background:#090b15;color:white;line-height:1.6}header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:#111426;position:sticky;top:0;z-index:10}.logo{font-size:23px;font-weight:bold;color:#a78bfa}nav a{color:white;text-decoration:none;margin-left:18px}nav a:hover{color:#a78bfa}.hero{text-align:center;padding:110px 20px;background:linear-gradient(135deg,#21154b,#101a36,#090b15)}.hero h1{font-size:clamp(38px,7vw,65px);line-height:1.2}.hero span{color:#a78bfa}.hero p{color:#ccc;margin:20px auto;max-width:600px}.btn{display:inline-block;background:#8257ed;color:white;padding:13px 25px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;font-size:16px;margin-top:15px}.btn:hover{background:#6840d2}section{padding:70px 8%}.heading{text-align:center;font-size:34px;margin-bottom:35px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}.card{background:#171b30;padding:25px;border:1px solid #303653;border-radius:15px;transition:transform .2s}.card:hover{transform:translateY(-5px)}.card h3{color:#b69cff;margin-bottom:10px}.price{font-size:34px;color:#a78bfa;font-weight:bold;margin:12px 0}.card ul{padding-left:20px;color:#ccc}.popular{border:2px solid #956dfc}.bargain{text-align:center;color:#fbbf24;font-size:20px;font-weight:bold;margin:-15px 0 35px;padding:15px;background:#29200d;border:1px solid #a77b20;border-radius:10px}.about{text-align:center;background:#111426}.about p{max-width:700px;margin:auto;color:#ccc}form{max-width:650px;margin:auto;background:#171b30;padding:28px;border-radius:15px}label{display:block;margin-top:15px;margin-bottom:5px}input,select,textarea{width:100%;padding:13px;border-radius:7px;border:1px solid #454b68;background:#0d1020;color:white}textarea{min-height:110px;resize:vertical}form .btn{width:100%}.note{font-size:13px;color:#aaa;margin-top:12px}footer{text-align:center;padding:30px;background:#111426;color:#aaa}@media(max-width:600px){header{flex-direction:column;gap:12px}nav a{margin:0 7px}section{padding:50px 6%}.hero{padding:75px 15px}}
+</style>
+</head>
+<body>
+<header><div class="logo">⚡ RUSH ANIMATION</div><nav><a href="#services">Services</a><a href="#prices">Packages</a><a href="#about">About</a><a href="#order">Order</a></nav></header>
+<div class="hero"><h1>Bring Your Stories<br>To <span>Life!</span></h1><p>Professional Animation, English & Hindi Dubbing, Video Editing and Social Media Management. You provide the script, we bring your imagination to life!</p><a href="#order" class="btn">ORDER NOW →</a></div>
+<section id="services"><h2 class="heading">Our Services</h2><div class="cards"><div class="card"><h3>🎬 Video Animation</h3><p>Transform your scripts into engaging animated videos.</p></div><div class="card"><h3>🎙️ English & Hindi Dubbing</h3><p>Give your videos English or Hindi voice-overs.</p></div><div class="card"><h3>✂️ Video Editing</h3><p>Make your videos more engaging with professional editing.</p></div><div class="card"><h3>📱 Social Media Handling</h3><p>Get help managing your social media accounts.</p></div><div class="card"><h3>🌐 Web Page Making</h3><p>Get a web page created for your online presence.</p></div></div></section>
+<section id="prices"><h2 class="heading">Our Packages</h2><div class="bargain">🎉 BARGAIN AVAILABLE! 🎉<br>Prices are negotiable. Contact us for the best deal!</div><div class="cards"><div class="card"><h3>🥉 BASIC PACKAGE</h3><div class="price">₹149</div><ul><li>Up to 5 minutes duration</li><li>English / Hindi dubbing</li><li>Handle 1 social media account</li><li>Maximum 15 videos</li></ul><a href="#order" class="btn" onclick="selectPackage('Basic - ₹149')">Choose Basic</a></div><div class="card popular"><h3>🥈 ULTRA PACKAGE ⭐</h3><div class="price">₹299</div><ul><li>Up to 10 minutes duration</li><li>English / Hindi dubbing</li><li>Moderate editing</li><li>Handle 2 social media accounts</li><li>20 videos</li></ul><a href="#order" class="btn" onclick="selectPackage('Ultra - ₹299')">Choose Ultra</a></div><div class="card"><h3>🥇 PREMIUM PACKAGE</h3><div class="price">₹499</div><ul><li>Up to 1 hour duration</li><li>English / Hindi dubbing</li><li>Maximum editing</li><li>Unlimited social media handling</li><li>Unlimited videos</li><li>Web page making</li><li>Web page handling</li></ul><a href="#order" class="btn" onclick="selectPackage('Premium - ₹499')">Choose Premium</a></div></div></section>
+<section class="about" id="about"><h2 class="heading">About Rush Animation</h2><p>Rush Animation is a creative animation and dubbing studio. We help creators turn their scripts and video ideas into entertaining content through animation, voice-over, video editing, social media management and web page services.</p></section>
+<section id="order"><h2 class="heading">Place Your Order</h2><form id="orderForm"><label for="name">Your Name</label><input type="text" id="name" placeholder="Enter your name" required><label for="email">Email Address</label><input type="email" id="email" placeholder="Enter your email" required><label for="service">Select Your Service</label><select id="service" required><option value="Video Animation">Video Animation</option><option value="English / Hindi Dubbing">English / Hindi Dubbing</option><option value="Video Editing">Video Editing</option><option value="Animation + Dubbing">Animation + Dubbing</option><option value="Social Media Handling">Social Media Handling</option><option value="Web Page Making">Web Page Making</option><option value="Web Page Handling">Web Page Handling</option></select><label for="package">Select Package</label><select id="package" required><option value="">Choose a package</option><option value="Basic - ₹149">Basic - ₹149</option><option value="Ultra - ₹299">Ultra - ₹299</option><option value="Premium - ₹499">Premium - ₹499</option></select><label for="language">Dubbing Language</label><select id="language" required><option value="Hindi">Hindi</option><option value="English">English</option><option value="Both">Both</option></select><label for="duration">Video Duration</label><input type="text" id="duration" placeholder="Example: 5 minutes"><label for="script">Your Script / Project Details</label><textarea id="script" placeholder="Paste your script or explain your project..." required></textarea><label for="video">Reference Video Link (Optional)</label><input type="url" id="video" placeholder="Paste a video link"><button type="submit" class="btn">SEND ORDER ON WHATSAPP →</button><p class="note">Your order details will open in WhatsApp.</p></form></section>
+<footer><h3>⚡ RUSH ANIMATION</h3><p>Turning Imagination Into Animation.</p><p>© 2026 Rush Animation. All rights reserved.</p></footer>
+<script>
+const WHATSAPP_NUMBER="917753021713";
+function selectPackage(packageName){document.getElementById("package").value=packageName}
+document.getElementById("orderForm").addEventListener("submit",function(e){e.preventDefault();const name=document.getElementById("name").value.trim();const email=document.getElementById("email").value.trim();const service=document.getElementById("service").value;const pack=document.getElementById("package").value;const language=document.getElementById("language").value;const duration=document.getElementById("duration").value;const script=document.getElementById("script").value.trim();const video=document.getElementById("video").value;const message=`NEW ORDER - RUSH ANIMATION
+
+Customer Name: ${name}
+Email: ${email}
+
+Service: ${service}
+Package: ${pack}
+Dubbing Language: ${language}
+Video Duration: ${duration||"Not specified"}
+
+Project Details:
+${script}
+
+Reference Video:
+${video||"Not provided"}
+
+Bargain Available - Please discuss the final price.
+
+Thank you!
+RUSH ANIMATION`;window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank")});
+</script>
+</body>
+</html>

@@ -1,2 +1,3 @@
-# rush-animation
-Rush Animation - Professional Animation Studio website
+# Rush Animation
+
+Professional Animation, dubbing, video editing, social media management, and web page services.
